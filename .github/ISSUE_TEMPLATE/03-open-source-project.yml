@@ -1,0 +1,30 @@
+name: 开源项目推荐
+description: 说明项目适合怎样的团队和任务。
+body:
+- type: markdown
+  attributes:
+    value: 请只分享可公开的信息。未知项可填“未知”。请勿提交凭据、隐私或未授权材料。
+- type: textarea
+  id: field-1
+  attributes:
+    label: 仓库地址与版本
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: 使用场景
+  validations:
+    required: true
+- type: textarea
+  id: field-3
+  attributes:
+    label: 许可证状态及依据
+  validations:
+    required: true
+- type: textarea
+  id: field-4
+  attributes:
+    label: 推荐理由和使用限制
+  validations:
+    required: true

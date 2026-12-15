@@ -1,0 +1,30 @@
+name: 请求更新
+description: 提供产品、政策或其他重要变化的证据。
+body:
+- type: markdown
+  attributes:
+    value: 请只分享可公开的信息。未知项可填“未知”。请勿提交凭据、隐私或未授权材料。
+- type: textarea
+  id: field-1
+  attributes:
+    label: 原文章链接或编号
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: 变化及生效日期
+  validations:
+    required: true
+- type: textarea
+  id: field-3
+  attributes:
+    label: 原始来源
+  validations:
+    required: true
+- type: textarea
+  id: field-4
+  attributes:
+    label: 影响范围
+  validations:
+    required: true

@@ -1,0 +1,39 @@
+name: 选题建议
+description: 提出值得验证的创业问题。
+body:
+- type: markdown
+  attributes:
+    value: 请只分享可公开的信息。未知项可填“未知”。请勿提交凭据、隐私或未授权材料。
+- type: dropdown
+  id: field-1
+  attributes:
+    label: 主分类
+    options:
+    - AI 创业机会
+    - 全球商业案例
+    - 高价值开源项目
+    - AI Agent 开发工艺
+    - AI 游戏创业
+    - 独立产品出海
+    - AI 自动化运营
+    - 创业基础知识
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: 目标读者和具体问题
+  validations:
+    required: true
+- type: textarea
+  id: field-3
+  attributes:
+    label: 研究价值及与已有内容的差异
+  validations:
+    required: true
+- type: textarea
+  id: field-4
+  attributes:
+    label: 可核查的初步来源
+  validations:
+    required: true

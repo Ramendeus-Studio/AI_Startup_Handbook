@@ -1,0 +1,30 @@
+name: 内容纠错
+description: 指出具体错误并给出可复核的依据。
+body:
+- type: markdown
+  attributes:
+    value: 请只分享可公开的信息。未知项可填“未知”。请勿提交凭据、隐私或未授权材料。
+- type: textarea
+  id: field-1
+  attributes:
+    label: 文章链接或编号
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: 段落或原文位置
+  validations:
+    required: true
+- type: textarea
+  id: field-3
+  attributes:
+    label: 错误及建议修正
+  validations:
+    required: true
+- type: textarea
+  id: field-4
+  attributes:
+    label: 原始证据与核查日期
+  validations:
+    required: true
