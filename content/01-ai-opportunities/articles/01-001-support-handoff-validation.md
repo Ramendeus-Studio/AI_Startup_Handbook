@@ -1,50 +1,6 @@
----
-article_id: 01-001
-title: 客服转给研发的工单总被退回，值得做一个 AI 检查工具吗？
-title_en: Is an AI Handoff Checker Worth Building for Support Teams?
-category: ai-opportunities
-subcategory: market-validation
-tags: [需求验证, 客服, 缺陷报告, 付费试点]
-article_type: opportunity_analysis
-created_at: "2026-12-16"
-updated_at: "2026-12-16"
-verified_at: "2026-12-16"
-next_review_at: "2027-01-16"
-status: published
-reviewed_by: "B01-cases"
-review_score: 92
-veto: false
-approval_ref: "B01-01-001"
-change_summary: "用三组回放比较现有流程、表单和 AI 检查，再验证采购意愿。"
-evidence_level: E
-sources:
-  - source_id: S01
-    title: Bug Writing Guidelines
-    publisher: Mozilla
-    url: https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: 缺陷报告中的复现步骤、预期与实际结果
-    evidence_level: A
-  - source_id: S02
-    title: Syntax for issue forms
-    publisher: GitHub
-    url: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: 用表单收集环境及复现步骤的现成做法
-    evidence_level: A
-  - source_id: S03
-    title: Summarizing ticket comments using generative AI
-    publisher: Zendesk
-    url: https://support.zendesk.com/hc/en-us/articles/8037649972634-Summarizing-ticket-comments-using-generative-AI
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: 现有摘要功能的公开评论和内部备注范围
-    evidence_level: A
----
-
 # 客服转给研发的工单总被退回，值得做一个 AI 检查工具吗？
+
+AI 创业机会 · 01-001 · 更新于 2026-12-16
 
 > 先借一张表单做对照。如果强制填写四个字段就能消除大部分追问，创业者可以省下一次开发。只有在信息散落于长对话、人工核对费时且团队愿意采购时，才值得试做 AI 版本。
 

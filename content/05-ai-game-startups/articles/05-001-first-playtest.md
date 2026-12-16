@@ -1,45 +1,6 @@
----
-article_id: "05-001"
-title: "玩家为什么不再开一局？用六回合小游戏设计第一次试玩"
-title_en: "Planning a First Playtest with a Six-Turn Game"
-category: ai-game-startups
-subcategory: game-testing
-tags: [游戏测试, 玩法原型, Steam Playtest, AI 辅助设计]
-article_type: product_development_process
-created_at: "2026-12-16"
-updated_at: "2026-12-16"
-verified_at: "2026-12-16"
-next_review_at: "2027-03-16"
-status: published
-reviewed_by: "B01-cases"
-review_score: 94
-veto: false
-approval_ref: "B01-05-001"
-change_summary: "枚举六回合的所有选择，验证可解性并设计试玩观察表。"
-evidence_level: E
-language: zh-CN
-summary: "先排除无解，再区分操作障碍、规则误读和缺少重玩的动力。附可手算的回合轨迹、试玩观察表与 Steam 招募检查点。"
-evidence_notes: "原创假设和判定阈值尚无玩家验证。文中可复算完整规则枚举，未构建客户端。"
-sources:
-  - source_id: S01
-    title: Steam Playtest
-    url: https://partner.steamgames.com/doc/features/playtest
-    publisher: Valve
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: "试玩应用、审核、招募、结束、收费和保密边界"
-    evidence_level: A
-  - source_id: S02
-    title: Content Survey
-    url: https://partner.steamgames.com/doc/gettingstarted/contentsurvey
-    publisher: Valve
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: "Steam 内容调查对生成式 AI 内容的分类和披露"
-    evidence_level: A
----
-
 # 玩家为什么不再开一局？用六回合小游戏设计第一次试玩
+
+AI 游戏创业 · 05-001 · 更新于 2026-12-16
 
 > 玩家在第四天输了，关掉窗口。是没发现水池有容量限制，还是已经想通解法，觉得重来没意思？两种情况要改的东西完全不同。下面用一个可在纸上复演的原型，把这个问题拆开。
 

@@ -1,42 +1,6 @@
----
-article_id: 08-001
-title: 一次 AI 调用只花两角，为什么每单收一元二还会亏？
-title_en: How to Calculate Break-Even Volume per Paid AI Task
-category: startup-fundamentals
-subcategory: startup-finance
-tags: [单位经济, 盈亏平衡, 人工复核, 成本测算]
-article_type: research_report
-created_at: "2026-12-16"
-updated_at: "2026-12-16"
-verified_at: "2026-12-16"
-next_review_at: "2027-12-16"
-status: published
-reviewed_by: "B01-cases"
-review_score: 97
-veto: false
-approval_ref: "B01-08-001"
-change_summary: "把重试与复核计入每件交付成本，计算保本量和工时上限。"
-evidence_level: E
-sources:
-  - source_id: S01
-    title: Break-even point
-    publisher: U.S. Small Business Administration
-    url: https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: 单一服务的保本销量、月固定成本和单位变动成本
-    evidence_level: A
-  - source_id: S02
-    title: Create a model response
-    publisher: OpenAI
-    url: https://developers.openai.com/api/reference/resources/responses/methods/create
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: 接口响应示例中用量字段的构成
-    evidence_level: A
----
-
 # 一次 AI 调用只花两角，为什么每单收一元二还会亏？
+
+创业基础知识 · 08-001 · 更新于 2026-12-16
 
 > 假设你卖的是一份整理好的表格，顾客只为验收通过的结果付费。这个月有 900 份付费交付，模型一共跑了 1,200 次。按下文假设，每单能留下 0.60 元分摊固定成本，全月仍差 1,260 元。即使找得到更多订单，团队也可能先耗尽复核工时。
 
