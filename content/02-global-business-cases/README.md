@@ -29,7 +29,7 @@
 
 <!-- AUTO:latest:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 02-001 · [Duolingo 的 9.2% 能当你的首购目标吗？](articles/02-001-duolingo-paid-penetration.md)
 
 <!-- AUTO:latest:END -->
 
@@ -37,7 +37,7 @@
 
 <!-- AUTO:articles:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 02-001 · [Duolingo 的 9.2% 能当你的首购目标吗？](articles/02-001-duolingo-paid-penetration.md)
 
 <!-- AUTO:articles:END -->
 

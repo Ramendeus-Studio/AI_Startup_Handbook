@@ -31,7 +31,7 @@
 
 <!-- AUTO:latest:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 07-001 · [客服工单自动分流怎么试？先让 AI 排队，客服保留派单权](articles/07-001-ticket-triage.md)
 
 <!-- AUTO:latest:END -->
 
@@ -39,7 +39,7 @@
 
 <!-- AUTO:articles:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 07-001 · [客服工单自动分流怎么试？先让 AI 排队，客服保留派单权](articles/07-001-ticket-triage.md)
 
 <!-- AUTO:articles:END -->
 
