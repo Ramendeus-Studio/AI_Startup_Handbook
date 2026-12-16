@@ -31,7 +31,7 @@
 
 <!-- AUTO:latest:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 05-001 · [玩家为什么不再开一局？用六回合小游戏设计第一次试玩](articles/05-001-first-playtest.md)
 
 <!-- AUTO:latest:END -->
 
@@ -39,7 +39,7 @@
 
 <!-- AUTO:articles:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 05-001 · [玩家为什么不再开一局？用六回合小游戏设计第一次试玩](articles/05-001-first-playtest.md)
 
 <!-- AUTO:articles:END -->
 

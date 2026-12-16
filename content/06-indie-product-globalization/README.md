@@ -31,7 +31,7 @@
 
 <!-- AUTO:latest:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 06-001 · [日本 App Store 的第一张截图，怎么测才知道值不值得换？](articles/06-001-japan-app-store-screenshots.md)
 
 <!-- AUTO:latest:END -->
 
@@ -39,7 +39,7 @@
 
 <!-- AUTO:articles:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 06-001 · [日本 App Store 的第一张截图，怎么测才知道值不值得换？](articles/06-001-japan-app-store-screenshots.md)
 
 <!-- AUTO:articles:END -->
 

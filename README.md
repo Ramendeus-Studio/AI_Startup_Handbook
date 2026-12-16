@@ -19,20 +19,28 @@
 | [07 · AI 自动化运营](content/07-ai-operations-automation/README.md) | 哪些工作可以自动执行，哪些需要人确认？ |
 | [08 · 创业基础知识](content/08-startup-fundamentals/README.md) | 如何算清一个客户带来的收入和成本？ |
 
-## 两条阅读路线
+## 按手头的任务阅读
 
-- **准备做第一款产品**　先用 01 验证需求，再用 08 算清成本，最后用 02 对照已有案例的增长条件。
-- **准备把原型交给用户**　从 03 核对技术依赖和许可，用 04 设计可靠性测试，再到 07 划定自动化范围。
+- **决定要不要做客服工具**　先用 01 的表单做对照，再用 07 估算误派和复核工时，最后按 08 算出每月要卖多少单才能保本。
+- **排查助手为什么答错**　用 03 重现中文短词漏检，再用 04 分清助手是选错了工具，还是传错了参数。
+- **设计第一次用户实验**　05 用纸笔检查游戏规则，06 比较日语商店截图，02 解释为什么下载或活跃数据不能直接回答首购问题。
 
 ## 编辑精选
 
 [精选索引](indexes/FEATURED.md)由编辑逐篇维护，说明文章适合谁、证据有多充分、哪些条件会改变结论。
 
-## 最新更新
+## 最新文章
 
 <!-- AUTO:latest:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 01-001 · [客服转给研发的工单总被退回，值得做一个 AI 检查工具吗？](content/01-ai-opportunities/articles/01-001-support-handoff-validation.md)
+- 2026-12-16 · 02-001 · [Duolingo 的 9.2% 能当你的首购目标吗？](content/02-global-business-cases/articles/02-001-duolingo-paid-penetration.md)
+- 2026-12-16 · 03-001 · [中文 FAQ 搜不到“退款”，换 SQLite FTS5 分词器有用吗？](content/03-open-source-projects/articles/03-001-sqlite-fts5-chinese-search.md)
+- 2026-12-16 · 04-001 · [Agent 选对工具却查错商品，怎样离线评测一次调用？](content/04-ai-agent-engineering/articles/04-001-offline-tool-selection-eval.md)
+- 2026-12-16 · 05-001 · [玩家为什么不再开一局？用六回合小游戏设计第一次试玩](content/05-ai-game-startups/articles/05-001-first-playtest.md)
+- 2026-12-16 · 06-001 · [日本 App Store 的第一张截图，怎么测才知道值不值得换？](content/06-indie-product-globalization/articles/06-001-japan-app-store-screenshots.md)
+- 2026-12-16 · 07-001 · [客服工单自动分流怎么试？先让 AI 排队，客服保留派单权](content/07-ai-operations-automation/articles/07-001-ticket-triage.md)
+- 2026-12-16 · 08-001 · [一次 AI 调用只花两角，为什么每单收一元二还会亏？](content/08-startup-fundamentals/articles/08-001-cost-per-paid-task.md)
 
 <!-- AUTO:latest:END -->
 

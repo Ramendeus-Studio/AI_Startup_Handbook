@@ -31,7 +31,7 @@
 
 <!-- AUTO:latest:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 08-001 · [一次 AI 调用只花两角，为什么每单收一元二还会亏？](articles/08-001-cost-per-paid-task.md)
 
 <!-- AUTO:latest:END -->
 
@@ -39,7 +39,7 @@
 
 <!-- AUTO:articles:BEGIN -->
 
-暂无正式文章，首批研究筹备中。
+- 2026-12-16 · 08-001 · [一次 AI 调用只花两角，为什么每单收一元二还会亏？](articles/08-001-cost-per-paid-task.md)
 
 <!-- AUTO:articles:END -->
 

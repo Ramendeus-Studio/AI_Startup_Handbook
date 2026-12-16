@@ -21,18 +21,28 @@ A field guide for indie developers, AI founders and small teams. Use the questio
 
 ## Suggested reading paths
 
-- **Testing an idea?** Start with demand in 01, work through costs in 08, then compare your assumptions with the cases in 02.
-- **Taking a prototype to production?** Review dependencies in 03, define reliability tests in 04 and decide where human approval belongs in 07.
+- **Deciding whether to build a support tool?** Compare a form with AI in 01, estimate the cost of rerouting and review in 07, then calculate break-even volume in 08.
+- **Debugging a wrong answer?** Reproduce a missed Chinese search term in 03. Use 04 to check whether the assistant picked the wrong tool or supplied the wrong argument.
+- **Planning a first user test?** Try a paper playtest in 05 or compare Japanese storefront screenshots in 06. Read 02 before using activity data to set a first-purchase target.
 
 ## Editors’ picks
 
 [Selected articles](indexes/FEATURED.md) include a recommendation, intended audience and date of verification.
 
-## Latest updates
+## Latest articles
+
+The links below open the original articles in Simplified Chinese.
 
 <!-- AUTO:latest:BEGIN -->
 
-No published articles yet. Initial research is underway.
+- 2026-12-16 · 01-001 · [Is an AI Handoff Checker Worth Building for Support Teams?](content/01-ai-opportunities/articles/01-001-support-handoff-validation.md)
+- 2026-12-16 · 02-001 · [Can Duolingo’s 9.2% Serve as Your First-Purchase Target?](content/02-global-business-cases/articles/02-001-duolingo-paid-penetration.md)
+- 2026-12-16 · 03-001 · [Why SQLite FTS5 Misses Short Chinese Search Terms](content/03-open-source-projects/articles/03-001-sqlite-fts5-chinese-search.md)
+- 2026-12-16 · 04-001 · [How to Evaluate Agent Tool Selection and Arguments Offline](content/04-ai-agent-engineering/articles/04-001-offline-tool-selection-eval.md)
+- 2026-12-16 · 05-001 · [Planning a First Playtest with a Six-Turn Game](content/05-ai-game-startups/articles/05-001-first-playtest.md)
+- 2026-12-16 · 06-001 · [Testing the First Screenshot of a Japanese App Store Listing](content/06-indie-product-globalization/articles/06-001-japan-app-store-screenshots.md)
+- 2026-12-16 · 07-001 · [Testing AI Ticket Routing with Human Dispatch](content/07-ai-operations-automation/articles/07-001-ticket-triage.md)
+- 2026-12-16 · 08-001 · [How to Calculate Break-Even Volume per Paid AI Task](content/08-startup-fundamentals/articles/08-001-cost-per-paid-task.md)
 
 <!-- AUTO:latest:END -->
 
