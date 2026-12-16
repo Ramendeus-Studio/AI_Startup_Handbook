@@ -1,42 +1,6 @@
----
-article_id: 04-001
-title: "Agent 选对工具却查错商品，怎样离线评测一次调用？"
-title_en: "How to Evaluate Agent Tool Selection and Arguments Offline"
-category: ai-agent-engineering
-subcategory: evaluation-observability
-tags: [AI Agent, 工具调用, 离线评测]
-article_type: agent_development_tutorial
-created_at: "2026-12-16"
-updated_at: "2026-12-16"
-verified_at: "2026-12-16"
-next_review_at: "2027-03-16"
-status: published
-reviewed_by: "B01-workflow"
-review_score: 94
-veto: false
-approval_ref: "B01-04-001"
-change_summary: "用八条合成记录区分工具选择、参数和越权错误。"
-evidence_level: D
-sources:
-  - source_id: S01
-    title: "Evaluation best practices"
-    url: https://developers.openai.com/api/docs/guides/evaluation-best-practices
-    publisher: OpenAI
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: "工具选择、参数精确度、边界用例与多次工具调用"
-    evidence_level: A
-  - source_id: S02
-    title: "Function calling"
-    url: https://developers.openai.com/api/docs/guides/function-calling
-    publisher: OpenAI
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: "开发者定义函数的调用提议与应用侧执行分离"
-    evidence_level: A
----
-
 # Agent 选对工具却查错商品，怎样离线评测一次调用？
+
+AI Agent 开发工艺 · 04-001 · 更新于 2026-12-16
 
 > 用八条合成记录复现选错工具、传错编号、重复查询和越权提议。先检验评分脚本，再考虑用它比较两个版本的 Agent。
 >

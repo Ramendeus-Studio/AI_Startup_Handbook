@@ -1,53 +1,6 @@
----
-article_id: "07-001"
-title: "客服工单自动分流怎么试？先让 AI 排队，客服保留派单权"
-title_en: "Testing AI Ticket Routing with Human Dispatch"
-category: ai-operations-automation
-subcategory: customer-support
-tags: [客服, 工单分流, Zendesk, 幂等, 人工复核]
-article_type: practical_operations
-created_at: "2026-12-16"
-updated_at: "2026-12-16"
-verified_at: "2026-12-16"
-next_review_at: "2027-03-16"
-status: published
-reviewed_by: "B01-cases"
-review_score: 92
-veto: false
-approval_ref: "B01-07-001"
-change_summary: "用七组输入测试分流建议，并设计漏单核对和回退流程。"
-evidence_level: E
-language: zh-CN
-summary: "用只读工单和内部建议队列试验 AI 分流。处理重复通知、工单更新和漏单，比较模型与表单规则的净收益。"
-evidence_notes: "仅在本地验证七组合成分流条件。模型效果、接口行为与节省工时均未实测。"
-sources:
-  - source_id: S01
-    title: Creating and monitoring webhooks
-    url: https://developer.zendesk.com/documentation/webhooks/creating-and-monitoring-webhooks/
-    publisher: Zendesk
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: "工单触发通知的连接方式、重复或漏投及重试"
-    evidence_level: A
-  - source_id: S02
-    title: Tickets
-    url: https://developer.zendesk.com/api-reference/ticketing/tickets/tickets/
-    publisher: Zendesk
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: "工单字段、工单分组、描述和更新时间戳"
-    evidence_level: A
-  - source_id: S03
-    title: Verifying webhook authenticity
-    url: https://developer.zendesk.com/documentation/webhooks/verifying/
-    publisher: Zendesk
-    source_type: official_primary
-    accessed_at: "2026-12-16"
-    supports: "通知签名和签名时间戳的验证"
-    evidence_level: A
----
-
 # 客服工单自动分流怎么试？先让 AI 排队，客服保留派单权
+
+AI 自动化运营 · 07-001 · 更新于 2026-12-16
 
 > “导出按钮被侧栏挡住了。”客户在表单里选了“导出”，真正需要看的也许是界面组。这类分歧适合交给 AI 找出来。先测它能否减少误派，再决定是否值得增加一个服务。
 

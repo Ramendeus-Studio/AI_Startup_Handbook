@@ -1,53 +1,6 @@
----
-article_id: 02-001
-title: "Duolingo 的 9.2% 能当你的首购目标吗？"
-title_en: "Can Duolingo’s 9.2% Serve as Your First-Purchase Target?"
-category: global-business-cases
-subcategory: monetization-cases
-tags: [Duolingo, 订阅, 免费增值, 队列分析]
-article_type: business_case_study
-created_at: "2026-12-16"
-updated_at: "2026-12-16"
-verified_at: "2026-12-16"
-next_review_at: "2027-06-16"
-status: published
-reviewed_by: "B01-engineering"
-review_score: 94
-veto: false
-approval_ref: "B01-02-001"
-change_summary: "对照两年披露数据，区分订阅渗透率和新用户首购率。"
-evidence_level: B
-sources:
-  - source_id: S01
-    title: "2025 Form 10-K"
-    url: https://www.sec.gov/Archives/edgar/data/1562088/000162828026012494/duol-20251231.htm
-    publisher: "Duolingo, Inc."
-    source_type: organization_or_author_disclosure
-    published_at: "2026-02-27"
-    accessed_at: "2026-12-16"
-    supports: 成立时间、产品、付费账户定义、季度和年度活跃分母、收入与成本
-    evidence_level: B
-  - source_id: S02
-    title: "Q4 / FY 2025 Shareholder Letter (Exhibit 99.1, 8-K/A)"
-    url: https://www.sec.gov/Archives/edgar/data/1562088/000162828026012513/q4fy25duolingo12-31x25shar.htm
-    publisher: "Duolingo, Inc."
-    source_type: organization_or_author_disclosure
-    published_at: null
-    accessed_at: "2026-12-16"
-    supports: 两年季度数据及管理层对广告摩擦和视频通话的判断与计划
-    evidence_level: B
-  - source_id: S03
-    title: "Duolingo Reports Fourth Quarter and Full Year 2025 Results"
-    url: https://investors.duolingo.com/news-releases/news-release-details/duolingo-reports-fourth-quarter-and-full-year-2025-results
-    publisher: "Duolingo, Inc."
-    source_type: organization_or_author_disclosure
-    published_at: "2026-02-26"
-    accessed_at: "2026-12-16"
-    supports: 业绩发布日与公司对免费学习体验的关注
-    evidence_level: B
----
-
 # Duolingo 的 9.2% 能当你的首购目标吗？
+
+全球商业案例 · 02-001 · 更新于 2026-12-16
 
 > 假如你刚给一款 AI 学习工具加了订阅，首月有 1,000 名新用户，能用 Duolingo 的年报预测其中 92 人会付钱吗？不能。要看清原因，先用同一份年报的数据算两遍。
 >
