@@ -4,6 +4,29 @@
 
 A field guide for indie developers, AI founders and small teams. Use the questions below to find a starting point for a product decision. Category pages and articles are primarily in Simplified Chinese.
 
+## Latest articles
+
+The links below open the original articles in Simplified Chinese.
+
+<!-- AUTO:latest:BEGIN -->
+
+- 2026-12-16 · 01-001 · [Is an AI Handoff Checker Worth Building for Support Teams?](content/01-ai-opportunities/articles/01-001-support-handoff-validation.md)
+- 2026-12-16 · 02-001 · [Can Duolingo’s 9.2% Serve as Your First-Purchase Target?](content/02-global-business-cases/articles/02-001-duolingo-paid-penetration.md)
+- 2026-12-16 · 03-001 · [Why SQLite FTS5 Misses Short Chinese Search Terms](content/03-open-source-projects/articles/03-001-sqlite-fts5-chinese-search.md)
+- 2026-12-16 · 04-001 · [How to Evaluate Agent Tool Selection and Arguments Offline](content/04-ai-agent-engineering/articles/04-001-offline-tool-selection-eval.md)
+- 2026-12-16 · 05-001 · [Planning a First Playtest with a Six-Turn Game](content/05-ai-game-startups/articles/05-001-first-playtest.md)
+- 2026-12-16 · 06-001 · [Testing the First Screenshot of a Japanese App Store Listing](content/06-indie-product-globalization/articles/06-001-japan-app-store-screenshots.md)
+- 2026-12-16 · 07-001 · [Testing AI Ticket Routing with Human Dispatch](content/07-ai-operations-automation/articles/07-001-ticket-triage.md)
+- 2026-12-16 · 08-001 · [How to Calculate Break-Even Volume per Paid AI Task](content/08-startup-fundamentals/articles/08-001-cost-per-paid-task.md)
+
+<!-- AUTO:latest:END -->
+
+## Featured Project — 51Arena
+
+**51Arena** is an HTML5 browser mini-game platform for mobile and desktop users. The handbook’s maintainers help operate it and use it to study AI game development, mini-game operations, and growth for independent products.
+
+**[Visit the official 51Arena website](https://www.51arena.com/?utm_source=github&utm_medium=referral&utm_campaign=handbook_homepage)** · [AI game startup research](content/05-ai-game-startups/README.md)
+
 [All articles](indexes/ALL_ARTICLES.md) · [Editors’ picks](indexes/FEATURED.md) · [Recent updates](indexes/RECENT_UPDATES.md) · [Contribute](CONTRIBUTING.md)
 
 ## Start with a question
@@ -28,25 +51,6 @@ A field guide for indie developers, AI founders and small teams. Use the questio
 ## Editors’ picks
 
 [Selected articles](indexes/FEATURED.md) include a recommendation, intended audience and date of verification.
-
-## Latest articles
-
-The links below open the original articles in Simplified Chinese.
-
-<!-- AUTO:latest:BEGIN -->
-
-- 2026-12-16 · 01-001 · [Is an AI Handoff Checker Worth Building for Support Teams?](content/01-ai-opportunities/articles/01-001-support-handoff-validation.md)
-- 2026-12-16 · 02-001 · [Can Duolingo’s 9.2% Serve as Your First-Purchase Target?](content/02-global-business-cases/articles/02-001-duolingo-paid-penetration.md)
-- 2026-12-16 · 03-001 · [Why SQLite FTS5 Misses Short Chinese Search Terms](content/03-open-source-projects/articles/03-001-sqlite-fts5-chinese-search.md)
-- 2026-12-16 · 04-001 · [How to Evaluate Agent Tool Selection and Arguments Offline](content/04-ai-agent-engineering/articles/04-001-offline-tool-selection-eval.md)
-- 2026-12-16 · 05-001 · [Planning a First Playtest with a Six-Turn Game](content/05-ai-game-startups/articles/05-001-first-playtest.md)
-- 2026-12-16 · 06-001 · [Testing the First Screenshot of a Japanese App Store Listing](content/06-indie-product-globalization/articles/06-001-japan-app-store-screenshots.md)
-- 2026-12-16 · 07-001 · [Testing AI Ticket Routing with Human Dispatch](content/07-ai-operations-automation/articles/07-001-ticket-triage.md)
-- 2026-12-16 · 08-001 · [How to Calculate Break-Even Volume per Paid AI Task](content/08-startup-fundamentals/articles/08-001-cost-per-paid-task.md)
-
-<!-- AUTO:latest:END -->
-
-[Browse the update log](indexes/RECENT_UPDATES.md)
 
 ## How to read the evidence
 
