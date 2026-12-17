@@ -30,7 +30,7 @@ Agent 工程实现见 04，游戏产品和发行见 05。
 
 <!-- AUTO:latest:BEGIN -->
 
-- 2026-12-16 · 03-001 · [中文 FAQ 搜不到“退款”，换 SQLite FTS5 分词器有用吗？](articles/03-001-sqlite-fts5-chinese-search.md)
+- 2026-12-17 · 03-001 · [帮助中心搜不到“退款”，该换 SQLite 的分词器吗？](articles/03-001-sqlite-fts5-chinese-search.md)
 
 <!-- AUTO:latest:END -->
 
@@ -38,7 +38,7 @@ Agent 工程实现见 04，游戏产品和发行见 05。
 
 <!-- AUTO:articles:BEGIN -->
 
-- 2026-12-16 · 03-001 · [中文 FAQ 搜不到“退款”，换 SQLite FTS5 分词器有用吗？](articles/03-001-sqlite-fts5-chinese-search.md)
+- 2026-12-17 · 03-001 · [帮助中心搜不到“退款”，该换 SQLite 的分词器吗？](articles/03-001-sqlite-fts5-chinese-search.md)
 
 <!-- AUTO:articles:END -->
 
