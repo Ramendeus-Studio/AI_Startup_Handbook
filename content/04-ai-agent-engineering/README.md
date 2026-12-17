@@ -31,7 +31,7 @@
 
 <!-- AUTO:latest:BEGIN -->
 
-- 2026-12-16 · 04-001 · [Agent 选对工具却查错商品，怎样离线评测一次调用？](articles/04-001-offline-tool-selection-eval.md)
+- 2026-12-17 · 04-001 · [Agent 选对工具却查错商品，怎样离线评测一次调用？](articles/04-001-offline-tool-selection-eval.md)
 
 <!-- AUTO:latest:END -->
 
@@ -39,7 +39,7 @@
 
 <!-- AUTO:articles:BEGIN -->
 
-- 2026-12-16 · 04-001 · [Agent 选对工具却查错商品，怎样离线评测一次调用？](articles/04-001-offline-tool-selection-eval.md)
+- 2026-12-17 · 04-001 · [Agent 选对工具却查错商品，怎样离线评测一次调用？](articles/04-001-offline-tool-selection-eval.md)
 
 <!-- AUTO:articles:END -->
 

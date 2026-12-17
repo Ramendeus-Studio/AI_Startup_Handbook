@@ -29,7 +29,7 @@
 
 <!-- AUTO:latest:BEGIN -->
 
-- 2026-12-16 · 01-001 · [客服转给研发的工单总被退回，值得做一个 AI 检查工具吗？](articles/01-001-support-handoff-validation.md)
+- 2026-12-17 · 01-001 · [客服转给研发的工单总被退回，值得做一个 AI 检查工具吗？](articles/01-001-support-handoff-validation.md)
 
 <!-- AUTO:latest:END -->
 
@@ -37,7 +37,7 @@
 
 <!-- AUTO:articles:BEGIN -->
 
-- 2026-12-16 · 01-001 · [客服转给研发的工单总被退回，值得做一个 AI 检查工具吗？](articles/01-001-support-handoff-validation.md)
+- 2026-12-17 · 01-001 · [客服转给研发的工单总被退回，值得做一个 AI 检查工具吗？](articles/01-001-support-handoff-validation.md)
 
 <!-- AUTO:articles:END -->
 
